@@ -1126,7 +1126,7 @@ function PorQueXNOD() {
   const credentials = [
     "Lidera proyectos de IA en Mercedes-Benz, Banco de Panamá e Isuzu. Empresas que no contratan a cualquiera.",
     "Más de 10 años haciendo software a medida para empresas exigentes en Argentina, Brasil, México, Chile, Colombia, Estados Unidos y España.",
-    "Dicta cada activación él mismo. No es un curso pregrabado ni un consultor que pasa una sola vez.",
+    "No es un curso pregrabado ni un consultor que pasa una sola vez: está en la sala, en vivo, con tu equipo.",
   ];
 
   const historia = "Alan empezó hace más de diez años haciendo software a medida para empresas. Vio de primera mano el caos que genera la IA mal usada y armó XNOD para ordenarlo. Hoy implementa IA en compañías de toda Latinoamérica y dicta cada activación él mismo.";
@@ -1832,12 +1832,12 @@ function FAQ() {
     { q: "¿Hay que pagarle algo a XNOD después?", a: "No. El asistente queda en la cuenta de ChatGPT o Claude que tu equipo ya usa. No hay cuotas ni renovaciones con nosotros." },
     { q: "¿Cuándo se paga y cuánto es?", a: "Son USD 750, una sola vez, anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto." },
     { q: "¿Política de cancelación?", a: "Más de 7 días antes: reembolso 100% o reprogramación sin cargo. Entre 3 y 7 días: 50% o reprogramación con cargo. Menos de 3 días: sin reembolso." },
-    { q: "Mis asesores ya usan ChatGPT, ¿vale la pena?", a: "Saber abrir ChatGPT no es lo mismo que tenerlo integrado a la captación, la tasación y el seguimiento. La activación ordena el uso disperso, define qué se sube y qué no, y deja un agente común y un kit de prompts para toda la oficina." },
+    { q: "Mis asesores ya usan ChatGPT, ¿vale la pena?", a: "Saber abrir ChatGPT no es lo mismo que tenerlo integrado a la captación, la tasación y el seguimiento. La activación ordena el uso disperso, define qué se sube y qué no, y deja un asistente común y un kit de prompts para toda la oficina." },
     { q: "¿Sirve para una oficina chica?", a: "Sí. Funciona desde 5 personas hasta 100+." },
     { q: "¿Cómo personalizan los ejemplos al rubro?", a: "En la llamada previa entendemos tu operación: cómo captás, en qué portales publicás, qué CRM usás y tus casos críticos. Con eso preparamos ejemplos que ejecutamos en vivo con datos similares a los tuyos, sin tocar información real de clientes." },
     { q: "¿En qué idioma se dicta?", a: "Español argentino por defecto. Podemos dictarlo en inglés con confirmación previa." },
     { q: "¿Qué necesita preparar mi oficina antes?", a: "Solo participar de la llamada de 15 minutos previa y avisar al equipo de la fecha. El asistente, el material y los ejemplos los traemos listos." },
-    { q: "¿Esto es material oficial de Century 21?", a: "No. Es una propuesta de XNOD preparada especialmente para las oficinas de la red Century 21. La activación y el agente son de XNOD; los personalizamos para tu franquicia. Podemos compartir referencias verificables en la llamada de coordinación." },
+    { q: "¿Esto es material oficial de Century 21?", a: "No. Es una propuesta de XNOD preparada especialmente para las oficinas de la red Century 21. La activación y el material son de XNOD; los personalizamos para tu franquicia y quedan cargados en la cuenta de ChatGPT o Claude de tu equipo. Podemos compartir referencias verificables en la llamada de coordinación." },
   ];
   return (
     <Section id="faq" bg={C.white}>
