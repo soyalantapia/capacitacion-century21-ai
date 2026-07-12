@@ -498,7 +498,7 @@ function Problema() {
                 letterSpacing: 2,
                 textTransform: "uppercase",
               }}>
-                de los leads
+                de los leads que se pierden
               </p>
             </div>
 
@@ -514,7 +514,7 @@ function Problema() {
                 marginBottom: 28,
               }}>
                 <p style={{ marginBottom: 16 }}>
-                  no se pierden por falta de consultas. <span style={{ color: C.textSecondary }}>Se pierden por seguimiento inconsistente: nadie contesta a tiempo, nadie recontacta, y la operación se enfría antes de la segunda llamada.</span>
+                  se caen por seguimiento inconsistente, <span style={{ color: C.textSecondary }}>no por falta de consultas: nadie contesta a tiempo, nadie recontacta, y la operación se enfría antes de la segunda llamada.</span>
                 </p>
                 <p style={{
                   fontWeight: 700,
@@ -624,12 +624,12 @@ function Solucion() {
               <p style={{ fontSize: 12, fontWeight: 700, color: "#fff", letterSpacing: 1.5, marginBottom: 14 }}>SÍ ES</p>
               <ul style={{ listStyle: "none", padding: 0, margin: 0, fontSize: 14.5, color: "rgba(255,255,255,0.95)" }}>
                 {[
-                  "Trabajo en vivo con toda tu oficina en simultáneo",
-                  "Casos hechos a medida del negocio inmobiliario",
-                  "Infraestructura entregada que queda funcionando",
-                  "Agente IA propio para tu inmobiliaria, sin caducidad",
-                  "Marco claro de qué se sube, qué no y bajo qué reglas",
-                  "Examen + certificación individual con resultados a la oficina",
+                  "Trabajo práctico: cada asesor resuelve tareas reales en vivo",
+                  "Hecho sobre tu operación real, no ejemplos genéricos",
+                  "Un agente IA propio, sin caducidad, para tu inmobiliaria",
+                  "Kit de prompts inmobiliarios listos para copiar y usar",
+                  "Grupo de WhatsApp Inmobiliarios AI con novedades cada semana",
+                  "Examen + certificación individual, con reporte a la dirección",
                   "Método ya aplicado en Mercedes-Benz, Banco de Panamá, Isuzu",
                 ].map((item, i) => (
                   <li key={i} style={{ display: "flex", gap: 10, marginBottom: 8, alignItems: "flex-start" }}>
@@ -690,7 +690,7 @@ function ComoLoHacemos() {
           Dos horas, cuatro bloques, un equipo que sale produciendo.
         </h2>
         <p className="xnod-lead" style={{ maxWidth: 760, marginBottom: 56 }}>
-          La activación tiene una progresión clara: entender la IA, aprender a dominarla, usarla con criterio y aplicarla al trabajo real de tu inmobiliaria. Cada bloque termina con algo que tu equipo se lleva puesto. El grueso del tiempo son manos a la obra.
+          La activación tiene una progresión clara: entender la IA, aprender a pedirle bien, lograr que trabaje para vos y aplicarla al trabajo real de tu inmobiliaria. Cada bloque termina con algo que tu equipo se lleva puesto. El grueso del tiempo son manos a la obra.
         </p>
       </FadeIn>
 
@@ -780,7 +780,7 @@ function Testimoniales() {
           El sector inmobiliario ya lo vivió.
         </h2>
         <p className="xnod-lead" style={{ maxWidth: 760, marginBottom: 56 }}>
-          Los colegios y consejos que nuclean a los corredores del país ya invitaron a XNOD. Ahora lo llevamos puertas adentro de tu franquicia Century 21.
+          CUCICBA y CPI, los colegios que nuclean a los corredores, ya invitaron a XNOD, junto con cámaras e instituciones de otros rubros. Ahora lo llevamos puertas adentro de tu franquicia Century 21.
         </p>
       </FadeIn>
 
@@ -869,10 +869,10 @@ function ImpactoDirecto() {
     { icon: <IconTarget />, area: "TUS CLIENTES", titulo: "Datos protegidos con reglas claras", texto: "Definimos qué información de propietarios, compradores e inquilinos se sube y qué no. Cero datos sensibles flotando." },
     { icon: <IconClock />, area: "TU PRODUCTIVIDAD", titulo: "8 a 12 horas por asesor / semana", texto: "Tareas que tomaban horas resueltas en minutos. Ese tiempo vuelve a captación y cierre." },
     { icon: <IconBot />, area: "TU OPERACIÓN", titulo: "Agente IA propio de tu inmobiliaria", texto: "No es una herramienta más. Redacta avisos, contesta consultas y resume documentación todos los días." },
-    { icon: <IconAward />, area: "TU MARCA", titulo: "Material listo para mostrar", texto: "Cobertura del evento + casos reales para redes, prensa y para posicionar tu oficina dentro de la red." },
+    { icon: <IconAward />, area: "TU MARCA", titulo: "Material listo para mostrar", texto: "Casos reales de tu oficina para redes, prensa y para posicionar tu inmobiliaria dentro de la red." },
     { icon: <IconSpark />, area: "TU TALENTO", titulo: "Asesores que ven inversión en ellos", texto: "Capacitación + certificado individual. Un equipo que se queda y atrae a los mejores." },
     { icon: <IconWhatsapp />, area: "TU CONTINUIDAD", titulo: "Soporte sin caducidad", texto: "Grupo de WhatsApp Inmobiliarios AI con contenido semanal. El agente IA sigue funcionando para siempre." },
-    { icon: <IconPhone />, area: "TU INVERSIÓN", titulo: "USD 750 fijo, una sola vez", texto: "Sin niveles, sin agregados, sin costos de uso del agente. Un solo paquete con todo." },
+    { icon: <IconPhone />, area: "TU INVERSIÓN", titulo: "USD 750 fijo, una sola vez", texto: "Sin niveles ocultos, sin costos de uso del agente. Un solo paquete con todo." },
   ];
 
   return (
@@ -935,13 +935,13 @@ function Impacto() {
     {
       industria: "Comercial · Respuesta a leads",
       titulo: "Del lead que se enfría al lead que se agenda",
-      antes: "Una consulta entraba por ZonaProp un domingo a la noche y el asesor la contestaba al día siguiente, cuando el comprador ya había escrito a otras tres inmobiliarias.",
+      antes: "Una consulta entraba por ZonaProp y el asesor la contestaba varias horas después, cuando el comprador ya había escrito a otras tres inmobiliarias.",
       despues: "La IA responde en segundos con los datos de la ficha y ofrece coordinar la visita. El asesor entra a cerrar, no a contestar tarde.",
       metric: "4 h → 2 min",
       metricLabel: "en la primera respuesta al lead",
     },
     {
-      industria: "Operaciones · Tasación / ACM",
+      industria: "Comercial · Tasación / ACM",
       titulo: "El análisis comparativo que gana la captación",
       antes: "Armar el ACM con comparables, promedios y el fundamento del valor tomaba dos o tres horas. A veces llegaba tarde a la listing presentation.",
       despues: "La IA arma el borrador del análisis comparativo y redacta el fundamento del valor. El tasador valida el precio final y llega primero, con mejor material.",
@@ -951,7 +951,7 @@ function Impacto() {
     {
       industria: "Marketing · Avisos y portales",
       titulo: "Un aviso que vende, en los tres portales a la vez",
-      antes: "Redactar el aviso y cargarlo en ZonaProp, Argenprop y Mercado Libre robaba media mañana. Muchas fichas quedaban con la lista fría de características.",
+      antes: "Redactar un buen aviso y adaptarlo a ZonaProp, Argenprop y Mercado Libre llevaba media hora por propiedad. Muchas fichas quedaban con la lista fría de características.",
       despues: "La IA redacta el aviso con gancho y lo adapta al formato de cada portal. Publicar en tres cuesta lo que antes costaba uno.",
       metric: "30 min → 3 min",
       metricLabel: "por aviso, listo para los 3 portales",
@@ -1096,16 +1096,16 @@ function ChatBubble({ side, children, loading }) {
 function PorQueXNOD() {
   const stats = [
     { num: "+1.000", label: "personas capacitadas" },
-    { num: "+50", label: "empresas en Latinoamérica" },
+    { num: "+50", label: "empresas implementando IA" },
     { num: "3", label: "áreas activadas: comercial · ops · marketing" },
-    { num: "+10 años", label: "implementando IA en empresas" },
+    { num: "+10 años", label: "construyendo tecnología para empresas" },
   ];
 
   const pillars = [
     {
       icon: <IconBot />,
-      titulo: "Implementamos, no enseñamos",
-      texto: "No vendemos cursos. Construimos software con IA todos los días. Cuando llegamos a tu oficina, llegamos con cicatrices, no con teoría.",
+      titulo: "Venimos de implementar, no de enseñar",
+      texto: "No somos una academia. Construimos software con IA todos los días. Cuando llegamos a tu oficina, llegamos con cicatrices, no con teoría.",
     },
     {
       icon: <IconAward />,
@@ -1146,7 +1146,7 @@ function PorQueXNOD() {
           La IA en tu inmobiliaria no la activa cualquiera.
         </h2>
         <p className="xnod-lead" style={{ maxWidth: 820, marginBottom: 64, color: "rgba(255,255,255,0.85)" }}>
-          Somos una fábrica de software y consultora en inteligencia artificial. No es una capacitación armada para vender. Es la puerta de entrada al método con el que ya transformamos empresas en toda Latinoamérica.
+          Somos una fábrica de software y consultora en inteligencia artificial. No es una capacitación armada para vender. Es la puerta de entrada al método con el que ya transformamos empresas en Latinoamérica, Estados Unidos y España.
         </p>
       </FadeIn>
 
@@ -1465,7 +1465,7 @@ function MarketingMarca() {
             La activación no es solo capacitación. Es contenido para que tu oficina se posicione frente a propietarios, compradores y frente a la propia red Century 21.
           </p>
           <p className="xnod-lead" style={{ marginBottom: 24 }}>
-            Con la cobertura audiovisual opcional (+USD 200), viene un fotógrafo y un filmaker a grabar toda la jornada: te llevás fotos y video listos para redes, presentaciones de captación y prensa.
+            Con la cobertura audiovisual opcional (+USD 200), viene un fotógrafo y un camarógrafo a grabar toda la jornada: te llevás fotos y video listos para redes, presentaciones de captación y prensa.
           </p>
           <p style={{ fontSize: 18, fontWeight: 600, color: C.primary }}>
             Pasás de "estamos viendo lo de la IA" a "ya la estamos aplicando con un equipo profesional". Eso capta: a propietarios, a compradores y a los mejores asesores.
@@ -1475,7 +1475,7 @@ function MarketingMarca() {
         <FadeIn delay={150}>
           <div style={{ background: C.surfaceCard, borderRadius: 20, padding: 36, border: `1px solid ${C.border}` }}>
             <p style={{ fontSize: 12, fontWeight: 700, color: C.primaryDark, letterSpacing: 1.5, marginBottom: 20 }}>
-              CONTENIDO QUE TE LLEVÁS
+CON LA COBERTURA OPCIONAL (+USD 200)
             </p>
             <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
               {[
@@ -1504,7 +1504,7 @@ function MarketingMarca() {
               ))}
             </ul>
             <p style={{ fontSize: 12, color: C.textMuted, marginTop: 8, fontStyle: "italic" }}>
-              * Cobertura audiovisual profesional con fotógrafo y filmaker: +USD 200.
+              * Cobertura audiovisual profesional con fotógrafo y camarógrafo: +USD 200.
             </p>
           </div>
         </FadeIn>
@@ -1528,7 +1528,7 @@ function Inversion() {
     "Viáticos incluidos",
   ];
   const noIncluye = [
-    "Cobertura audiovisual profesional: fotógrafo + filmaker (+USD 200)",
+    "Cobertura audiovisual profesional: fotógrafo + camarógrafo (+USD 200)",
     "Grupos segmentados por área (cada grupo se cotiza aparte)",
   ];
   const comparativa = [
@@ -1576,7 +1576,7 @@ function Inversion() {
                 }}>Todo incluido. Cero sorpresas.</span>
               </h2>
               <p className="xnod-lead" style={{ color: "rgba(255,255,255,0.85)", maxWidth: 720, margin: "0 auto" }}>
-                Pago anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto. Sin niveles, sin agregados, sin renovaciones.
+                Pago anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto. Sin niveles, sin costos de uso, sin renovaciones.
               </p>
             </div>
           </FadeIn>
@@ -1827,12 +1827,12 @@ function FAQ() {
     { q: "¿El agente IA tiene fecha de vencimiento?", a: "No. Una vez creado para tu inmobiliaria, queda funcionando sin límite de tiempo. Tu equipo lo consulta para siempre." },
     { q: "¿Cuánto cuesta mantener el agente IA después?", a: "Nada. Corre sobre la cuenta de XNOD. Tu oficina no paga costos de uso." },
     { q: "¿Cuándo se paga y cuánto es?", a: "Son USD 750, una sola vez, anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto." },
-    { q: "¿Política de cancelación?", a: "Más de 7 días antes: reembolso 100% o reprogramación sin cargo. Entre 3 y 7 días: 50% o reprogramación con cargo. Menos de 72 hs: sin reembolso." },
+    { q: "¿Política de cancelación?", a: "Más de 7 días antes: reembolso 100% o reprogramación sin cargo. Entre 3 y 7 días: 50% o reprogramación con cargo. Menos de 3 días: sin reembolso." },
     { q: "Mis asesores ya usan ChatGPT, ¿vale la pena?", a: "Saber abrir ChatGPT no es lo mismo que tenerlo integrado a la captación, la tasación y el seguimiento. La activación ordena el uso disperso, define qué se sube y qué no, y deja un agente común y un kit de prompts para toda la oficina." },
     { q: "¿Sirve para una oficina chica?", a: "Sí. Funciona desde 5 personas hasta 100+." },
     { q: "¿Cómo personalizan los ejemplos al rubro?", a: "En la llamada previa entendemos tu operación: cómo captás, en qué portales publicás, qué CRM usás y tus casos críticos. Con eso preparamos ejemplos que ejecutamos en vivo con datos similares a los tuyos, sin tocar información real de clientes." },
     { q: "¿En qué idioma se dicta?", a: "Español argentino por defecto. Podemos dictarlo en inglés con confirmación previa." },
-    { q: "¿Qué necesita preparar mi oficina antes?", a: "Solo participar de la llamada de 30 minutos previa y avisar al equipo de la fecha. El agente IA, el material y los ejemplos los traemos listos." },
+    { q: "¿Qué necesita preparar mi oficina antes?", a: "Solo participar de la llamada de 15 minutos previa y avisar al equipo de la fecha. El agente IA, el material y los ejemplos los traemos listos." },
     { q: "¿Esto es material oficial de Century 21?", a: "No. Es una propuesta de XNOD preparada especialmente para las oficinas de la red Century 21. La activación y el agente son de XNOD; los personalizamos para tu franquicia. Podemos compartir referencias verificables en la llamada de coordinación." },
   ];
   return (
