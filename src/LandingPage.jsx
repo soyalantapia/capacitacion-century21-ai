@@ -365,7 +365,7 @@ function Hero() {
             </h1>
 
             <p className="xnod-lead" style={{ maxWidth: 760, marginBottom: 28, color: "rgba(255,255,255,0.92)", fontSize: 20 }}>
-              <strong style={{ color: "#fff" }}>En 2 horas activamos a toda tu oficina en el uso productivo de IA</strong>, con casos reales del rubro: captación, tasación, respuesta a leads y marketing de propiedades. Tu equipo se va con un agente IA propio, sin caducidad.
+              <strong style={{ color: "#fff" }}>En 2 horas activamos a toda tu oficina en el uso productivo de IA</strong>, con casos reales del rubro: captación, tasación, respuesta a leads y marketing de propiedades. Tu equipo se va con todo el material de la charla cargado en un asistente de ChatGPT o Claude, listo para usar.
             </p>
 
             {/* Hero stats strip */}
@@ -630,7 +630,7 @@ function Solucion() {
                 {[
                   "Trabajo práctico: cada asesor resuelve tareas reales en vivo",
                   "Hecho sobre tu operación real, no ejemplos genéricos",
-                  "Un agente IA propio, sin caducidad, para tu inmobiliaria",
+                  "El material de la charla cargado en ChatGPT o Claude, listo para tu equipo",
                   "Kit de prompts inmobiliarios listos para copiar y usar",
                   "Grupo de WhatsApp Inmobiliarios AI con novedades cada semana",
                   "Examen + certificación individual, con reporte a la dirección",
@@ -872,11 +872,11 @@ function ImpactoDirecto() {
     { icon: <IconUsers />, area: "TU EQUIPO", titulo: "Asesores con criterio común", texto: "Broker, gerentes y asesores con el mismo marco. Cero brecha entre quien ya usa IA y quien nunca la tocó." },
     { icon: <IconTarget />, area: "TUS CLIENTES", titulo: "Datos protegidos con reglas claras", texto: "Definimos qué información de propietarios, compradores e inquilinos se sube y qué no. Cero datos sensibles flotando." },
     { icon: <IconClock />, area: "TU PRODUCTIVIDAD", titulo: "8 a 12 horas por asesor / semana", texto: "Tareas que tomaban horas resueltas en minutos. Ese tiempo vuelve a captación y cierre." },
-    { icon: <IconBot />, area: "TU OPERACIÓN", titulo: "Agente IA propio de tu inmobiliaria", texto: "No es una herramienta más. Redacta avisos, contesta consultas y resume documentación todos los días." },
+    { icon: <IconBot />, area: "TU OPERACIÓN", titulo: "Un asistente con el material de la charla", texto: "Cargamos el contenido en ChatGPT o Claude, según lo que use tu equipo. Redacta avisos, contesta consultas y resume documentación." },
     { icon: <IconAward />, area: "TU MARCA", titulo: "Material listo para mostrar", texto: "Casos reales de tu oficina para redes, prensa y para posicionar tu inmobiliaria dentro de la red." },
     { icon: <IconSpark />, area: "TU TALENTO", titulo: "Asesores que ven inversión en ellos", texto: "Capacitación + certificado individual. Un equipo que se queda y atrae a los mejores." },
-    { icon: <IconWhatsapp />, area: "TU CONTINUIDAD", titulo: "Soporte sin caducidad", texto: "Grupo de WhatsApp Inmobiliarios AI con contenido semanal. El agente IA sigue funcionando para siempre." },
-    { icon: <IconPhone />, area: "TU INVERSIÓN", titulo: "USD 750 fijo, una sola vez", texto: "Sin niveles ocultos, sin costos de uso del agente. Un solo paquete con todo." },
+    { icon: <IconWhatsapp />, area: "TU CONTINUIDAD", titulo: "Soporte que sigue", texto: "Grupo de WhatsApp Inmobiliarios AI con contenido nuevo cada semana. El material y el asistente quedan para tu equipo." },
+    { icon: <IconPhone />, area: "TU INVERSIÓN", titulo: "USD 750 fijo, una sola vez", texto: "Sin niveles ocultos, sin renovaciones. Un solo paquete con todo." },
   ];
 
   return (
@@ -1021,7 +1021,7 @@ function Impacto() {
 }
 
 /* ============================================================
- *  7 · DIFERENCIADOR — Agente IA sin caducidad
+ *  7 · DIFERENCIADOR — El material cargado en tu herramienta
  * ============================================================ */
 
 function Diferenciador() {
@@ -1034,7 +1034,7 @@ function Diferenciador() {
             Otros te dan una capacitación.<br/>Nosotros dejamos un sistema.
           </h2>
           <p className="xnod-lead" style={{ marginBottom: 18 }}>
-            La mayoría de las capacitaciones se diluyen en una semana. La nuestra deja un agente IA propio para tu inmobiliaria, sin límite de tiempo. Tu equipo le pide un aviso, una tasación o un mensaje de seguimiento cuando quiera, para siempre.
+            La mayoría de las capacitaciones se diluyen en una semana. La nuestra deja todo el material de la charla cargado en un asistente de ChatGPT o Claude, en la herramienta que tu equipo ya usa. Le piden un aviso, una tasación o un mensaje de seguimiento cuando quieran.
           </p>
           <p className="xnod-lead" style={{ marginBottom: 18 }}>
             Y sumás a tu equipo al grupo de WhatsApp de Inmobiliarios AI: prompts, herramientas y novedades de IA aplicadas al rubro, cada semana.
@@ -1051,10 +1051,10 @@ function Diferenciador() {
                 <IconBot />
               </div>
               <div>
-                <div style={{ fontSize: 14, fontWeight: 600, color: C.primaryDeep }}>Agente IA · Tu Inmobiliaria</div>
+                <div style={{ fontSize: 14, fontWeight: 600, color: C.primaryDeep }}>Asistente IA · Tu Inmobiliaria</div>
                 <div style={{ fontSize: 12, color: C.success, display: "flex", alignItems: "center", gap: 6 }}>
                   <span style={{ width: 6, height: 6, borderRadius: "50%", background: C.success, display: "inline-block" }}/>
-                  En línea · Sin caducidad
+                  Cargado con el material de la charla
                 </div>
               </div>
             </div>
@@ -1461,7 +1461,7 @@ function MarketingMarca() {
     <Section bg={C.white}>
       <div className="xnod-grid-2" style={{ alignItems: "center", gap: 56 }}>
         <FadeIn>
-          <p className="xnod-eyebrow">Marketing para tu marca</p>
+          <p className="xnod-eyebrow">Complemento opcional · +USD 200</p>
           <h2 className="xnod-h2">
             Una inmobiliaria que invierte en IA tiene algo para mostrar.
           </h2>
@@ -1526,7 +1526,7 @@ function Inversion() {
     "Llamada previa de coordinación con vos",
     "Jornada personalizada de 2 hs (presencial u online)",
     "Examen individual + certificado por asesor",
-    "Agente IA propio sin caducidad para tu inmobiliaria",
+    "El material de la charla cargado en un asistente (ChatGPT o Claude)",
     "Kit de prompts inmobiliarios (captación, tasación, avisos, seguimiento)",
     "Grupo de WhatsApp Inmobiliarios AI con contenido semanal",
     "Viáticos incluidos",
@@ -1538,7 +1538,7 @@ function Inversion() {
   const comparativa = [
     { item: "Plataforma de e-learning inmobiliaria", costo: "USD 2.000+", costoLabel: "por año", note: "Videos genéricos que nadie termina" },
     { item: "Consultoría de transformación digital", costo: "USD 5.000+", costoLabel: "por proyecto", note: "Sin entregables reutilizables" },
-    { item: "XNOD Activate", costo: "USD 750", costoLabel: "todo incluido · sin caducidad", note: "Toda tu oficina capacitada", highlight: true },
+    { item: "XNOD Activate", costo: "USD 750", costoLabel: "todo incluido · una sola vez", note: "Toda tu oficina capacitada", highlight: true },
   ];
 
   return (
@@ -1572,15 +1572,15 @@ function Inversion() {
                 fontSize: "clamp(32px, 5vw, 56px)",
                 lineHeight: 1.05,
               }}>
-                Un solo precio.<br/>
+                Un pago. Toda tu oficina.<br/>
                 <span style={{
                   background: `linear-gradient(135deg, ${C.accentLight} 0%, ${C.accent} 100%)`,
                   WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
-                }}>Todo incluido. Cero sorpresas.</span>
+                }}>Para siempre, sin cuotas.</span>
               </h2>
               <p className="xnod-lead" style={{ color: "rgba(255,255,255,0.85)", maxWidth: 720, margin: "0 auto" }}>
-                Pago anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto. Sin niveles, sin costos de uso, sin renovaciones.
+                Pago anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto. Sin niveles, sin cuotas, sin renovaciones.
               </p>
             </div>
           </FadeIn>
@@ -1648,7 +1648,7 @@ function Inversion() {
                   <div style={{ display: "grid", gap: 12 }}>
                     {[
                       { num: "2h", label: "Una jornada con toda tu oficina" },
-                      { num: "0", label: "Costos de uso del agente después" },
+                      { num: "0", label: "Software nuevo que instalar" },
                       { num: "1", label: "Pago, sin renovaciones" },
                     ].map((b, i) => (
                       <div key={i} style={{
@@ -1828,15 +1828,15 @@ function FAQ() {
   const preguntas = [
     { q: "¿Cuánto dura la activación?", a: "2 horas. Presencial u online." },
     { q: "¿Cuántas personas pueden participar?", a: "No hay límite. Vos definís el tope: broker, gerentes y asesores. Si querés grupos separados por área, cada grupo se cotiza aparte." },
-    { q: "¿El agente IA tiene fecha de vencimiento?", a: "No. Una vez creado para tu inmobiliaria, queda funcionando sin límite de tiempo. Tu equipo lo consulta para siempre." },
-    { q: "¿Cuánto cuesta mantener el agente IA después?", a: "Nada. Corre sobre la cuenta de XNOD. Tu oficina no paga costos de uso." },
+    { q: "¿Qué queda después de la activación?", a: "El material completo de la charla cargado en un asistente de ChatGPT o Claude, en la herramienta que tu equipo ya usa. Queda para siempre y lo consultan cuando quieran." },
+    { q: "¿Hay que pagarle algo a XNOD después?", a: "No. El asistente queda en la cuenta de ChatGPT o Claude que tu equipo ya usa. No hay cuotas ni renovaciones con nosotros." },
     { q: "¿Cuándo se paga y cuánto es?", a: "Son USD 750, una sola vez, anticipado al confirmar fecha. Aceptamos pesos al dólar venta oficial, USD o cripto." },
     { q: "¿Política de cancelación?", a: "Más de 7 días antes: reembolso 100% o reprogramación sin cargo. Entre 3 y 7 días: 50% o reprogramación con cargo. Menos de 3 días: sin reembolso." },
     { q: "Mis asesores ya usan ChatGPT, ¿vale la pena?", a: "Saber abrir ChatGPT no es lo mismo que tenerlo integrado a la captación, la tasación y el seguimiento. La activación ordena el uso disperso, define qué se sube y qué no, y deja un agente común y un kit de prompts para toda la oficina." },
     { q: "¿Sirve para una oficina chica?", a: "Sí. Funciona desde 5 personas hasta 100+." },
     { q: "¿Cómo personalizan los ejemplos al rubro?", a: "En la llamada previa entendemos tu operación: cómo captás, en qué portales publicás, qué CRM usás y tus casos críticos. Con eso preparamos ejemplos que ejecutamos en vivo con datos similares a los tuyos, sin tocar información real de clientes." },
     { q: "¿En qué idioma se dicta?", a: "Español argentino por defecto. Podemos dictarlo en inglés con confirmación previa." },
-    { q: "¿Qué necesita preparar mi oficina antes?", a: "Solo participar de la llamada de 15 minutos previa y avisar al equipo de la fecha. El agente IA, el material y los ejemplos los traemos listos." },
+    { q: "¿Qué necesita preparar mi oficina antes?", a: "Solo participar de la llamada de 15 minutos previa y avisar al equipo de la fecha. El asistente, el material y los ejemplos los traemos listos." },
     { q: "¿Esto es material oficial de Century 21?", a: "No. Es una propuesta de XNOD preparada especialmente para las oficinas de la red Century 21. La activación y el agente son de XNOD; los personalizamos para tu franquicia. Podemos compartir referencias verificables en la llamada de coordinación." },
   ];
   return (
@@ -2231,8 +2231,8 @@ export default function LandingPage() {
         <PorQueXNOD />
         <EventosAnteriores />
         <ParaQuienEs />
-        <MarketingMarca />
         <Inversion />
+        <MarketingMarca />
         <FAQ />
         <CTAFinal />
         <Footer />
