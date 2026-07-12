@@ -310,14 +310,18 @@ function Wordmark({ size = 16, color = C.accentLight }) {
  * Violeta de marca XNOD junto al dorado Century 21 (los dos logotipos conviven). */
 const XNOD_VIOLET = "#5B34E0";
 function XnodLogo({ height = 18, textColor = "#FFFFFF" }) {
+  const iso = height * 1.08;
   return (
-    <span style={{ display: "inline-flex", alignItems: "center", gap: height * 0.34, whiteSpace: "nowrap" }}>
-      <svg width={height} height={height} viewBox="0 0 100 100" fill="none" aria-hidden="true" style={{ display: "block", flexShrink: 0 }}>
-        <circle cx="50" cy="50" r="32" stroke={XNOD_VIOLET} strokeWidth="9" />
-        <line x1="21" y1="79" x2="79" y2="21" stroke={XNOD_VIOLET} strokeWidth="4" />
-        <circle cx="19" cy="81" r="8" fill={XNOD_VIOLET} />
-        <circle cx="81" cy="19" r="8" fill={XNOD_VIOLET} />
-        <path d="M37 37 L63 63 M63 37 L37 63" stroke="#FFFFFF" strokeWidth="3" strokeOpacity="0.5" strokeLinecap="round" />
+    <span style={{ display: "inline-flex", alignItems: "center", gap: height * 0.32, whiteSpace: "nowrap" }}>
+      <svg width={iso} height={iso} viewBox="0 0 100 100" fill="none" aria-hidden="true" style={{ display: "block", flexShrink: 0 }}>
+        {/* anillo violeta abierto (gaps por donde cruza el eje) */}
+        <circle cx="50" cy="50" r="33" fill="none" stroke={XNOD_VIOLET} strokeWidth="9" strokeDasharray="73 31" transform="rotate(-45 50 50)" />
+        {/* eje diagonal con nodos (trazo de la X extendido) */}
+        <line x1="16" y1="84" x2="84" y2="16" stroke={XNOD_VIOLET} strokeWidth="4.5" strokeLinecap="round" />
+        <circle cx="15" cy="85" r="8" fill={XNOD_VIOLET} />
+        <circle cx="85" cy="15" r="8" fill={XNOD_VIOLET} />
+        {/* segundo trazo de la X */}
+        <line x1="34" y1="34" x2="66" y2="66" stroke="#F5F2EA" strokeWidth="7" strokeLinecap="round" />
       </svg>
       <span style={{ fontSize: height * 0.74, fontWeight: 700, letterSpacing: "0.1em", color: textColor }}>XNOD</span>
     </span>

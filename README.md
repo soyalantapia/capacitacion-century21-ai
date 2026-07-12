@@ -54,5 +54,4 @@ src/
 - Precio USD 750; add-on de cobertura audiovisual (fotógrafo + filmaker) +USD 200.
 - Testimoniales reales (CUCICBA, CPI, Unión de Parlamentarios, Instituto Cervantes): las citas de
   CUCICBA y CPI están adaptadas al foco inmobiliario. **Alan debe validar los retoques antes de publicar.**
-- Los clientes citados (Mercedes-Benz, Banco de Panamá, Isuzu) vienen de la landing base de XNOD:
-  **confirmar con Alan el permiso de uso de esas marcas antes de publicar.**
+- Clientes citados (Mercedes-Benz, Banco de Panamá, Isuzu): uso de marcas confirmado por Alan.
